@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+db.sqlite3
+.env
+venv/
+.venv/
+artifacts/*.joblib
+artifacts/*.json
+artifacts/*.pkl
+media/
+staticfiles/

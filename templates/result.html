@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-lg-10">
+    <div class="card shadow-sm border-0">
+      <div class="card-body p-4 p-md-5">
+        <h2 class="mb-3">Prediction Result</h2>
+        <div class="alert alert-success">
+          Predicted Output: <strong>{{ prediction }}</strong>
+        </div>
+        <p class="mb-1"><strong>Best model:</strong> {{ best_model_name }}</p>
+        <p class="mb-4"><strong>Best accuracy:</strong> {{ best_accuracy|floatformat:4 }}</p>
+
+        <h4 class="mb-3">Algorithm Comparison</h4>
+        <div class="table-responsive">
+          <table class="table table-bordered">
+            <thead>
+              <tr><th>Algorithm</th><th>Accuracy</th></tr>
+            </thead>
+            <tbody>
+              {% for row in comparison %}
+                <tr>
+                  <td>{{ row.name }}</td>
+                  <td>{{ row.accuracy|floatformat:4 }}</td>
+                </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+
+        <a class="btn btn-primary" href="/dashboard/">Predict Again</a>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-lg-10">
+    <div class="card shadow-sm border-0">
+      <div class="card-body p-4 p-md-5">
+        <h1 class="mb-3">Student Placement Prediction using Machine Learning & Django</h1>
+        <p class="lead mb-3">
+          This app trains multiple classification models and predicts whether a student will be placed.
+        </p>
+        <p class="mb-4">
+          It follows the assignment brief: classification models, Django login system, input form, prediction output, and model comparison.
+        </p>
+        <div class="d-flex gap-2">
+          <a class="btn btn-primary" href="/register/">Get Started</a>
+          <a class="btn btn-outline-secondary" href="/login/">Login</a>
+        </div>
+        <hr class="my-4">
+        <p class="mb-0">
+          Status: {% if artifacts_ready %}<span class="badge text-bg-success">Model ready</span>{% else %}<span class="badge text-bg-danger">Train model first</span>{% endif %}
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

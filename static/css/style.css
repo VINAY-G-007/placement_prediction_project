@@ -1,0 +1,4 @@
+body { font-family: Arial, Helvetica, sans-serif; }
+.card { border-radius: 18px; }
+.form-control, .form-select, input, select, textarea { border-radius: 10px; }
+label { font-weight: 600; }
